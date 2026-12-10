@@ -16,7 +16,7 @@ Fast, non-destructive Python CLI for **CTF Web Challenge Triage**. Automates the
 ## Installation
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/nnsang06/webtriage
 cd webtriage
 python3 -m venv .venv
 source .venv/bin/activate
